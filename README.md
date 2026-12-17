@@ -17,7 +17,7 @@ I spent 17 years in manufacturing and logistics. Now I build the systems I wish 
 | [MCP Manager](https://github.com/AreteDriver/mcp-manager) | Preview configuration changes across AI clients. |
 | [agent-lint](https://github.com/AreteDriver/agent-lint) | Catch missing limits and cost risks in workflow files. |
 | [Arete Evals](https://github.com/AreteDriver/arete-evals) | Compare recorded responses using repeatable checks. |
-| [Argus Overview](https://github.com/Arete-Consortium/Argus_Overview) | Explore the Linux window manager and its tests. Preserved for reference. |
+| [Argus Overview](https://github.com/AreteDriver/Argus_Overview) | Explore the Linux window manager and its tests. Preserved for reference. |
 | [AI Skills](https://github.com/AreteDriver/ai-skills) | Inspect reusable instructions for code review. |
 | [Forgehand](https://github.com/AreteDriver/Forgehand-public) | Review the public design for verifying coding tasks. Implementation is private. |
 
