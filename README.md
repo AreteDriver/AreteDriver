@@ -23,4 +23,4 @@ I spent 17 years in manufacturing and logistics. Now I build the systems I wish 
 
 I document how I approach evaluation, operational controls and handoffs in [The Human Stack](https://github.com/AreteDriver/the-human-stack).
 
-[Portfolio](https://aretedriver.github.io/arete-portfolio/) · [LinkedIn](https://www.linkedin.com/in/james-y-3b77b3120) · [Writing](https://aretedriver.substack.com/) · [Email](mailto:jamesyng79@gmail.com)
+[Portfolio](https://aretedriver.github.io/arete-portfolio/) · [LinkedIn](https://www.linkedin.com/in/james-y-3b77b3120) · [Writing](https://aretedriver.substack.com/) · [Email](mailto:jamesyng79@gmail.com) · [Support development](https://buymeacoffee.com/aretedriver)
