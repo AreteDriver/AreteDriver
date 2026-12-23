@@ -25,7 +25,7 @@ This page replaces stale portfolio claims with honest, evidence-based status. If
 | [memboot](https://github.com/AreteDriver/memboot) | 2026-07-03 | Memory layer concept superseded by Animus Kernel `DurableObjectStore` |
 | [promptctl](https://github.com/AreteDriver/promptctl) | 2026-07-06 | CLI tool for prompt versioning. Functional but not actively developed. |
 | [context-hygiene](https://github.com/AreteDriver/context-hygiene) | 2026-07-06 | Context-window management. Merged concepts into Animus Head Phase 3. |
-| [ai-spend](https://github.com/AreteDriver/ai-spend) | 2026-07-06 | Token-cost tracking. Superseded by Animus Forge budget controls. |
+| [ai-spend](https://pypi.org/project/ai-spend/) | 2026-07-06 | Token-cost tracking. Superseded by Animus Forge budget controls. |
 | [mcp-manager](https://github.com/AreteDriver/mcp-manager) | 2026-07-10 | MCP server registry UI. Partial; no install docs. |
 | [mcp-fuzz](https://github.com/AreteDriver/mcp-fuzz) | 2026-07-06 | MCP server fuzz testing. Experimental. |
 | [azure-ops-mcp](https://github.com/AreteDriver/azure-ops-mcp) | 2026-07-06 | Azure MCP server. No recent usage evidence. |
