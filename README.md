@@ -19,7 +19,7 @@ I spent 17 years in manufacturing and logistics. Now I build the systems I wish 
 | [Arete Evals](https://github.com/AreteDriver/arete-evals) | Compare recorded responses using repeatable checks. |
 | [Argus Overview](https://github.com/AreteDriver/Argus_Overview) | Explore the Linux window manager and its tests. Preserved for reference. |
 | [AI Skills](https://github.com/AreteDriver/ai-skills) | Inspect reusable instructions for code review. |
-| [Forgehand](https://github.com/AreteDriver/Forgehand-public) | Review the public design for verifying coding tasks. Implementation is private. |
+| Arete Engine | In development. The implementation is private; the full product is intended for a future release. |
 
 I document how I approach evaluation, operational controls and handoffs in [The Human Stack](https://github.com/AreteDriver/the-human-stack).
 
